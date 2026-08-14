@@ -1,0 +1,9 @@
+/.env
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/bootstrap/cache/*.php
+/database/database.sqlite-journal

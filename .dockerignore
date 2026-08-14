@@ -1,0 +1,9 @@
+.git
+.env
+vendor
+node_modules
+docker-data/app-storage/*
+docker-data/repositories/*
+!docker-data/app-storage/.gitkeep
+!docker-data/repositories/.gitkeep
+storage/logs/*
